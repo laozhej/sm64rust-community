@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SM64Rust · The missing tick</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f8f6ef;color:#162747;font:17px/1.55 system-ui,sans-serif}header,main,footer{width:min(1140px,90%);margin:auto}header,footer{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding:24px 0}header{border-bottom:1px solid #b4babd}b.logo{letter-spacing:-1px;font-size:24px}.logo span{color:#b23716}nav{display:flex;gap:24px}a{color:inherit;text-underline-offset:5px}nav a{font-size:15px;font-weight:650}.intro{display:grid;grid-template-columns:1fr 1.04fr;gap:6%;align-items:center;padding:7vw 0}h1,h2,h3,p{margin:0 0 18px}h1{font-size:clamp(46px,5.6vw,78px);line-height:1.01;letter-spacing:-.065em}h2{font-size:32px;letter-spacing:-.04em;line-height:1.12}h3{font-size:21px;letter-spacing:-.025em}.kicker,small,label{font:700 12px/1.55 ui-monospace,monospace;letter-spacing:.09em;text-transform:uppercase}.kicker{color:#a63b1c}.intro p:not(.kicker){max-width:47ch}.panel{background-color:#142745;background-image:radial-gradient(#324465 1px,transparent 1px);background-size:18px 18px;color:white;padding:clamp(18px,3vw,38px);border-radius:18px;box-shadow:6px 8px 0 #d6dbe0}.panel small{color:#97e7e2}.panel h2{margin-top:8px}.panel p{font-size:15px}table{width:100%;border-spacing:5px;margin:8px -5px 18px;table-layout:fixed;font:600 17px ui-monospace,monospace}th:first-child{width:30%;text-align:left}th{font-size:12px;color:#c5d3e4}td{height:46px;background:#b3eeea;color:#112440;text-align:center;border-radius:5px}td.diff{background:#ffac82}select{display:block;width:100%;padding:10px;margin:5px 0 16px;border:1px solid #8096b6;color:white;background:#142745;font:inherit;border-radius:6px}#result{border-top:1px solid #62728b;padding-top:15px;min-height:95px}#result p{margin:3px 0;color:#e2ebf9}.button{display:inline-block;background:#b63a16;color:white;padding:11px 18px;text-decoration:none;font-weight:bold;border-radius:6px;margin-top:8px}.ways{border-top:1px solid #b4babd;padding:36px 0;display:grid;grid-template-columns:repeat(3,1fr);gap:5%}.ways p{font-size:16px}footer{border-top:1px solid #b4babd;font-size:13px}a:hover{text-decoration-thickness:3px}a:focus-visible,select:focus-visible{outline:3px solid #ea873c;outline-offset:4px}@media(max-width:850px){.intro,.ways{grid-template-columns:1fr;gap:30px}.intro{padding:38px 0}.panel{box-shadow:3px 4px 0 #d6dbe0}nav{gap:16px}th{font-size:11px}}
+</style>
+<header><b class="logo">SM64<span>Rust</span></b><nav><a href="#lab">Try the lab</a><a href="#join">Contribute</a></nav></header>
+<main>
+<section class="intro"><div><p class="kicker">Independent project · Test workshop</p>
+<h1>Would you catch one missing tick?</h1>
+<p>We’re translating Super Mario 64 gameplay into Rust. A single frame can change a route, so we need tests that notice the smallest differences.</p>
+<p>The engine is private. You can challenge our testing ideas right here with four letters and a few seconds.</p>
+<a class="button" href="#join">Find a first task ↓</a></div>
+<section class="panel" id="lab"><small>Lab 01 / Synthetic replay</small><h2>Do these runs agree?</h2>
+<p>Each run owes us four ticks. Each letter is one observation.</p>
+<label for="scenario">Experiment</label><select id="scenario"><option>Remove the last tick</option><option>Change one letter</option><option>Cut both runs short</option><option>Keep both runs complete</option></select>
+<table aria-label="Synthetic replay observations"><thead><tr><th>Tick</th><th>0</th><th>1</th><th>2</th><th>3</th></tr></thead><tbody id="runs"></tbody></table>
+<div aria-live="polite" id="result"></div>
+<noscript>Enable JavaScript to try the experiment, or read the example in the README.</noscript></section></section>
+<section id="join"><h2>One small way in</h2><div class="ways">
+<article><p class="kicker">01 / Rust</p><h3><a href="lab/README.md">Write a failing example</a></h3><p>Try the standalone lab. What happens when two runs repeat the same tick number?</p><a href="lab/check.rs" download>Download check.rs</a></article>
+<article><p class="kicker">02 / Gameplay</p><h3><a href="CONTRIBUTING.md">Describe a boundary</a></h3><p>Choose a moment where changing one input could alter the outcome. Tell us exactly what to measure.</p></article>
+<article><p class="kicker">03 / AI review</p><h3><a href="docs/workflow.md">Challenge an assumption</a></h3><p>Give the author and reviewer different questions. Can they find the same mistake independently?</p></article>
+</div></section></main>
+<footer><span>Independent project. Unaffiliated with Nintendo.</span><a href="docs/evidence.md">Read the dated evidence report</a></footer>
+<script>
+const examples = [['AABC','AAB'],['AABC','AACC'],['AAB','AAB'],['AABC','AABC']];
+function evaluate(a,b){
+ const n=Math.min(a.length,b.length);
+ const pairs=a.slice(0,n)===b.slice(0,n);
+ const full=pairs && a.length===4 && b.length===4;
+ const detail=full?'Four observations each. Every pair agrees.':!pairs?'At tick 2, the reference says B and the candidate says C.':a.length===b.length?'Both runs lost tick 3. Only the requested duration exposes this.':'The pairwise check stopped early. Tick 3 has no partner.';
+ return {pairs,full,detail};
+}
+const menu=document.querySelector('#scenario');
+function render(){
+ const [a,b]=examples[menu.selectedIndex], verdict=evaluate(a,b);
+ document.querySelector('#runs').innerHTML=[a,b].map((run,row)=>'<tr><th scope="row">'+(row?'Candidate':'Reference')+'</th>'+Array.from({length:4},(_,i)=>'<td class="'+(!run[i]||a[i]!==b[i]?'diff':'')+'">'+(run[i]||'—')+'</td>').join('')+'</tr>').join('');
+ document.querySelector('#result').innerHTML='<strong>Pairs '+(verdict.pairs?'agree':'differ')+' · Four-tick check '+(verdict.full?'passes':'fails')+'</strong><p>'+verdict.detail+'</p>';
+}
+menu.addEventListener('change',render);render();
+</script>
+</html>
