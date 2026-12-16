@@ -1,6 +1,8 @@
 # Make one observation someone else can reproduce
 
-Choose one task below. You can propose a case in an issue or submit a focused pull request against this workshop. No engine access is required. Check existing issues and pull requests for overlap first.
+Never programmed? [Tell us a weird trick](https://github.com/sm64rs/community/issues/new?template=weird-trick.md) in plain words. That counts as a contribution, and good ones become tests.
+
+Otherwise, choose one task below. You can propose a case in an issue or submit a focused pull request against this workshop. No engine access is required. Check existing issues and pull requests for overlap first.
 
 | Task | What to submit | How to tell it is done |
 |---|---|---|
@@ -27,9 +29,15 @@ Choose one task below. You can propose a case in an issue or submit a focused pu
 - If AI helped, describe its role and what you verified yourself. Do not paste private conversations.
 - Keep the task small enough for someone else to reproduce. Contributions to the lab should keep the existing Rust tests passing. A failing counterexample can be filed as an issue first.
 
-## No claims needed
+## Claims, by task size
 
-Tasks are not assigned or reserved. A comment saying you will work on something is welcome but reserves nothing. The first pull request that meets the done check is merged. If two people solve the same task, both are credited in the issue.
+| Task size | How it works |
+|---|---|
+| Small (under about two hours, the starter tasks here) | Open to everyone, no claim needed. The first pull request that meets the done check is merged; others who solve it are credited in the issue. |
+| Tricks, replays and research notes | Send as many as you like. Several people covering the same situation is useful, not wasted. |
+| Substantial (labelled `large`) | You may ask in the issue to reserve it for 7 days, once you have had one pull request merged here. A maintainer marks it reserved with the end date. Post progress to extend; an expired reservation reopens the task. |
+
+A comment saying you will work on a small task is welcome but reserves nothing.
 
 ## Who answers
 

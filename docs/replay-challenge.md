@@ -24,6 +24,12 @@ One of these, posted in your issue:
 | **Stopped early** | One build stopped before the end. That is incomplete, not a match. |
 | **Refused** | The file breaks a rule above. We say which one. |
 
+Once per-function reach figures are published (after the next full test run), each verdict will also say what your run added:
+
+- how many translated functions it ran that no recording had run before;
+- how many previously missed planted errors it now catches;
+- whether it touched a situation on the [wanted list](wanted.md).
+
 The compared fields are level, timer, Mario's action, position, velocity and speed, and hashes of every object, the camera, the collision triangles and sound.
 
 ## What we keep
