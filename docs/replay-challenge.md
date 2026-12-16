@@ -1,6 +1,6 @@
 # Replay challenge
 
-**Status: pilot.** Submissions are open. Verdicts are run privately and posted by hand at first, so expect a few days.
+**Status: pilot.** Submissions are open. Verdicts are run privately and posted by hand at first, so expect a few days, and longer while a full test run is in progress.
 
 Send us a controller recording. We play it on the C build and on the build with Rust in it, compare every frame, and post the verdict in your issue. You never need the engine, and we never need your game files.
 
@@ -28,7 +28,7 @@ The compared fields are level, timer, Mario's action, position, velocity and spe
 
 ## What we keep
 
-If your run adds coverage, its input sequence joins the private test set, credited in its header. The input is all we keep. By submitting you license the recording under [CC BY 4.0](../LICENSE-docs), so we can keep and credit it.
+We keep the input sequence and nothing else. A run may later be added to the private test set; that is decided case by case and is not promised. If it is added, you are credited in its header. By submitting you license the recording under [CC BY 4.0](../LICENSE-docs), so we can keep and credit it.
 
 ## What a pass means
 
