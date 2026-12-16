@@ -11,7 +11,7 @@ Send us a controller recording. We play it on the C build and on the build with 
 - One sentence on what the run does and why it might be hard: a wall kick at a ledge edge, a Koopa fleeing at an angle, a Bob-omb thrown into another.
 - Your own recording, or one whose licence allows reuse. Say which. A TASVideos publication is fine with its number.
 
-Zip the `.m64` and attach it to a [replay challenge issue](https://github.com/sm64rs/community/issues/new?template=replay-challenge.md). Do not attach ROMs, save files, savestates or screenshots.
+Zip the `.m64` and attach it to a [replay challenge issue](https://github.com/sm64rs/sm64rust-community/issues/new?template=replay-challenge.md). Do not attach ROMs, save files, savestates or screenshots.
 
 ## What you get back
 

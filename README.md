@@ -43,7 +43,7 @@ Our translation reference is a PC build of the C code. Cartridge behavior is a s
 ## Where you can help
 
 - **New to Rust?** Add a two-line test for a missing tick or explain why a comparison stops early.
-- **Played it for years, never programmed?** [Tell us a weird trick](https://github.com/sm64rs/community/issues/new?template=weird-trick.md) in plain words: where, what you do, what happens.
+- **Played it for years, never programmed?** [Tell us a weird trick](https://github.com/sm64rs/sm64rust-community/issues/new?template=weird-trick.md) in plain words: where, what you do, what happens.
 - **Know the game?** [Send a replay](docs/replay-challenge.md) of a tricky moment. We play it on both builds and post the first difference. The [wanted list](docs/wanted.md) names situations our tests do not reach yet. No recording? Describe the edge case precisely instead.
 - **Build testing tools?** Improve [tracediff or plant](tools/README.md), our open test tools.
 - **Like breaking checkers?** Challenge one with synthetic data. Include a case that should still pass.

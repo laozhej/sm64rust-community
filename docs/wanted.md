@@ -26,6 +26,6 @@ These come from planted-error reports dated 13 to 15 December 2026, made against
 
 "Missed" counts errors that neither the direct function tests nor any recorded run caught. Some may turn out to be harmless changes. Those get a written reason rather than a new run.
 
-Have an idea but no recording? Describe the moment in a [test idea issue](https://github.com/sm64rs/community/issues/new?template=counterexample.md). Say what to do, when and what to watch, and mark it untested.
+Have an idea but no recording? Describe the moment in a [test idea issue](https://github.com/sm64rs/sm64rust-community/issues/new?template=counterexample.md). Say what to do, when and what to watch, and mark it untested.
 
 [Back to the workshop](../README.md)

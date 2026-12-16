@@ -14,7 +14,7 @@ You also need [Git](https://git-scm.com/downloads) and a free GitHub account.
 
 ## 2. Fork the repository
 
-On [github.com/sm64rs/community](https://github.com/sm64rs/community), press **Fork**. This makes your own copy, which you can change freely.
+On [github.com/sm64rs/sm64rust-community](https://github.com/sm64rs/sm64rust-community), press **Fork**. This makes your own copy, which you can change freely.
 
 ## 3. Clone your fork
 
