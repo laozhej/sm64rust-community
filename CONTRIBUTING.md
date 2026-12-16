@@ -2,7 +2,7 @@
 
 Never programmed? [Tell us a weird trick](https://github.com/sm64rs/community/issues/new?template=weird-trick.md) in plain words. That counts as a contribution, and good ones become tests.
 
-Otherwise, choose one task below. You can propose a case in an issue or submit a focused pull request against this workshop. No engine access is required. Check existing issues and pull requests for overlap first.
+Otherwise, choose one task below. Never made a pull request? Follow the [first pull request guide](docs/first-pull-request.md). You can propose a case in an issue or submit a focused pull request against this workshop. No engine access is required. Check existing issues and pull requests for overlap first.
 
 | Task | What to submit | How to tell it is done |
 |---|---|---|

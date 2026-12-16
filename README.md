@@ -8,7 +8,7 @@ SM64Rust is an independent project translating Super Mario 64 gameplay into Rust
 
 It is a learning project: Rust, AI-assisted development and review, and running a project in the open, in service of understanding a game almost thirty years old.
 
-This is the public workshop for the project's testing methods, research and contributor guides. The engine and its development history are private for now. Finished modules are released as a separate, clean copy of their code. Everything in the workshop can be explored without a ROM or game assets.
+This is the public workshop for the project's testing methods, research and contributor guides. The engine and its development history are private for now. Finished modules will be released as a separate, clean copy of their code, each reviewed before publication. None has been released yet. Everything in the workshop can be explored without a ROM or game assets.
 
 ## What a check looks like
 
