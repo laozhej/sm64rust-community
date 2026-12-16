@@ -5,10 +5,12 @@ Choose one task below. You can propose a case in an issue or submit a focused pu
 | Task | What to submit | How to tell it is done |
 |---|---|---|
 | 01 · A repeated tick | A test in [the lab](lab/check.rs) | Two identical runs with tick IDs 0, 1, 1 fail. Repeated letters on distinct ticks still pass. |
-| 02 · A shared missing tail | A proposed checker signature and tests | The same three observations pass when three ticks are requested and fail when four are requested. Include a zero-duration case. |
-| 03 · Find the first difference | A small diagnostic for synthetic traces | Distinguish a changed letter from a missing observation. Show expected and actual values and the first affected tick. |
+| 02 · A shared missing tail | A change to [tracediff](tools/tracediff/src/main.rs) and its tests, or a proposed signature in an issue | The same three ticks pass when three are requested and fail when four are requested. Include a zero-duration case. Replace the `known_gap_` test. |
+| 03 · Find the first difference | A change to [tracediff](tools/tracediff/src/main.rs) | When lengths differ, say which ticks are missing or extra instead of only refusing. Keep changed values reported as they are now. |
 | 04 · Describe a gameplay boundary | An issue using the example below | A reviewer can identify one variable, two nearby inputs and an observable outcome. Mark predictions as untested. |
 | 05 · Review the workflow | A documentation change | Show an instruction two reviewers interpreted differently, then supply clearer wording and an example. |
+| 06 · Send a replay | A [replay challenge](docs/replay-challenge.md) issue with an `.m64` | The run follows the rules on that page and says what it exercises. Runs reaching a [wanted situation](docs/wanted.md) come first. |
+| 07 · Plant errors in your own code | An issue or pull request using [plant](tools/README.md) | Report one missed plant and either the test that catches it or the reason it cannot change behaviour. |
 
 ## Example research note
 
@@ -24,6 +26,14 @@ Choose one task below. You can propose a case in an issue or submit a focused pu
 - Keep examples original and self-contained. Describe game observations in your own words. Leave out game code, copyrighted assets, binaries, personal details and private logs.
 - If AI helped, describe its role and what you verified yourself. Do not paste private conversations.
 - Keep the task small enough for someone else to reproduce. Contributions to the lab should keep the existing Rust tests passing. A failing counterexample can be filed as an issue first.
+
+## No claims needed
+
+Tasks are not assigned or reserved. A comment saying you will work on something is welcome but reserves nothing. The first pull request that meets the done check is merged. If two people solve the same task, both are credited in the issue.
+
+## Who answers
+
+SM64Rust is maintained with AI help. Replies from the `sm64rust` account are written by the project's automation, say so, and are approved by a maintainer before they are posted. A maintainer decides what is merged.
 
 ## What happens next
 
