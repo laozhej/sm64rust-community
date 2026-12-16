@@ -1,0 +1,4 @@
+# tick 2 is missing
+0 action=idle x=0 y=0
+1 action=walk x=4 y=0
+3 action=fall x=12 y=30

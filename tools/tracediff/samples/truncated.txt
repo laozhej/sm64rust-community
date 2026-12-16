@@ -1,0 +1,4 @@
+# the run stopped after tick 2
+0 action=idle x=0 y=0
+1 action=walk x=4 y=0
+2 action=jump x=8 y=40

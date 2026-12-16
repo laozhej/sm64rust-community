@@ -36,6 +36,6 @@ The engine is still mostly C. A pass means the parts already in Rust agreed with
 
 ## Why we ask for runs
 
-Our [planted-error tests](evidence.md) still miss some situations. The [wanted list](wanted.md) names them. A run that reaches one of them is the most useful thing you can send.
+Some deliberately planted errors still go unnoticed by every test. The [wanted list](wanted.md) names the situations they sit in. A run that shows one of those situations clearly is the most useful thing you can send.
 
 [Back to the workshop](../README.md)
